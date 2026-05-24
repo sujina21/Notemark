@@ -7,6 +7,10 @@ import com.twugteam.sujina.notemark.R
 
 
 
+val BookOpen01: ImageVector
+    @Composable
+    get() = ImageVector.vectorResource(R.drawable.book_open_01)
+
 val Check: ImageVector
     @Composable
     get() = ImageVector.vectorResource(R.drawable.check)
